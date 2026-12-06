@@ -1,0 +1,43 @@
+{
+  "name": "kirayahub",
+  "version": "1.0.0",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "build:apk": "eas build -p android --profile preview"
+  },
+  "dependencies": {
+    "expo": "~54.0.0",
+    "expo-status-bar": "~3.0.0",
+    "expo-sqlite": "~16.0.0",
+    "expo-file-system": "~19.0.0",
+    "expo-image-picker": "~17.0.0",
+    "expo-print": "~15.0.0",
+    "expo-sharing": "~14.0.0",
+    "expo-document-picker": "~14.0.0",
+    "expo-font": "~14.0.6",
+    "expo-build-properties": "~1.0.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "@react-navigation/native": "^6.1.18",
+    "@react-navigation/bottom-tabs": "^6.6.1",
+    "@react-navigation/stack": "^6.4.1",
+    "react-native-screens": "~4.16.0",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-gesture-handler": "~2.28.0",
+    "@expo/vector-icons": "^15.0.0",
+    "react-native-chart-kit": "^6.12.0",
+    "react-native-svg": "15.12.1",
+    "date-fns": "^3.6.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.0",
+    "babel-preset-expo": "~54.0.10"
+  },
+  "overrides": {
+    "expo-font": "~14.0.6"
+  },
+  "private": true
+}
